@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abhishek | Web Designer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#0f172a;
+  color:#fff;
+  overflow-x:hidden;
+}
+
+/* ===== Animated Gradient Background ===== */
+
+body::before{
+  content:"";
+  position:fixed;
+  top:-50%;
+  left:-50%;
+  width:200%;
+  height:200%;
+  background:radial-gradient(circle at 30% 30%, #4a6cf7, transparent 40%),
+             radial-gradient(circle at 70% 70%, #9333ea, transparent 40%),
+             radial-gradient(circle at 50% 50%, #06b6d4, transparent 40%);
+  animation:rotateBg 20s linear infinite;
+  z-index:-2;
+  opacity:0.25;
+}
+
+@keyframes rotateBg{
+  from{ transform:rotate(0deg); }
+  to{ transform:rotate(360deg); }
+}
+
+/* Floating particles */
+
+.particle{
+  position:fixed;
+  width:4px;
+  height:4px;
+  background:white;
+  border-radius:50%;
+  opacity:0.3;
+  animation:float 10s linear infinite;
+  z-index:-1;
+}
+
+@keyframes float{
+  from{ transform:translateY(100vh); }
+  to{ transform:translateY(-10vh); }
+}
+
+/* Header */
+
+header{
+  padding:20px 0;
+  backdrop-filter:blur(10px);
+  background:rgba(255,255,255,0.05);
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+.container{
+  width:90%;
+  max-width:1100px;
+  margin:auto;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  font-size:22px;
+  font-weight:600;
+  color:#4a6cf7;
+}
+
+nav ul{
+  list-style:none;
+  display:flex;
+  gap:25px;
+}
+
+nav a{
+  text-decoration:none;
+  color:#ddd;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#4a6cf7;
+}
+
+/* Hero */
+
+.hero{
+  text-align:center;
+  padding:120px 20px;
+}
+
+.hero h1{
+  font-size:42px;
+  margin-bottom:15px;
+  background:linear-gradient(90deg,#4a6cf7,#9333ea);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+  color:#ccc;
+  margin-bottom:30px;
+}
+
+.btn{
+  padding:12px 28px;
+  background:#4a6cf7;
+  border-radius:30px;
+  text-decoration:none;
+  color:white;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#9333ea;
+  transform:translateY(-3px);
+  box-shadow:0 10px 25px rgba(147,51,234,0.4);
+}
+
+/* Sections */
+
+section{
+  padding:80px 0;
+}
+
+.section-title{
+  text-align:center;
+  margin-bottom:50px;
+  font-size:28px;
+}
+
+/* Cards */
+
+.projects-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+}
+
+.card{
+  padding:25px;
+  border-radius:15px;
+  backdrop-filter:blur(15px);
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.1);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 20px 40px rgba(0,0,0,0.4);
+}
+
+/* Contact */
+
+.contact form{
+  max-width:500px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+input,textarea{
+  padding:12px;
+  border-radius:8px;
+  border:none;
+  outline:none;
+  background:rgba(255,255,255,0.05);
+  color:white;
+}
+
+button{
+  padding:12px;
+  border:none;
+  border-radius:30px;
+  background:#4a6cf7;
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#9333ea;
+}
+
+/* Footer */
+
+footer{
+  text-align:center;
+  padding:20px;
+  color:#aaa;
+  font-size:14px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+  .hero h1{ font-size:30px; }
+}
+
+/* Generate Multiple Particles */
+.particle:nth-child(1){ left:10%; animation-duration:8s; }
+.particle:nth-child(2){ left:20%; animation-duration:12s; }
+.particle:nth-child(3){ left:35%; animation-duration:9s; }
+.particle:nth-child(4){ left:50%; animation-duration:14s; }
+.particle:nth-child(5){ left:65%; animation-duration:11s; }
+.particle:nth-child(6){ left:80%; animation-duration:7s; }
+.particle:nth-child(7){ left:90%; animation-duration:10s; }
+
+</style>
+</head>
+<body>
+
+<!-- Floating Particles -->
+<div class="particle"></div>
+<div class="particle"></div>
+<div class="particle"></div>
+<div class="particle"></div>
+<div class="particle"></div>
+<div class="particle"></div>
+<div class="particle"></div>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">Abhishek</div>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <h1>Hi, I'm Abhishek</h1>
+  <p>Creative Web Designer crafting modern dark-themed experiences.</p>
+  <a href="#projects" class="btn">View My Work</a>
+</section>
+
+<section id="projects">
+  <div class="container">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects-grid">
+      <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>Modern dark UI personal portfolio.</p>
+      </div>
+      <div class="card">
+        <h3>Landing Page</h3>
+        <p>Startup landing page with animations.</p>
+      </div>
+      <div class="card">
+        <h3>E-commerce UI</h3>
+        <p>Minimal shopping interface.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <h2 class="section-title">Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  © 2026 Abhishek | Web Designer
+</footer>
+
+</body>
+</html>
